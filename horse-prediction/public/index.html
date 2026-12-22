@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Horse Race Analysis</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">International analysis</p>
+      <h1>Horse Race Analysis</h1>
+    </div>
+    <p class="disclaimer">Analytical estimates only. Not guaranteed results. Not betting advice.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="home">
+      <div class="row">
+        <div class="chips" id="countryChips"></div>
+        <label class="date-label">Date
+          <input type="date" id="dateInput" />
+        </label>
+        <button type="button" id="refreshBtn">Refresh</button>
+      </div>
+      <p class="hint" id="statusLine">Choose a country. Date defaults to today in India.</p>
+      <div id="sourceBox" class="sources"></div>
+      <div id="meetingList" class="meetings"></div>
+    </section>
+
+    <section class="panel hidden" id="meetingPanel">
+      <button type="button" class="linkish" id="backHome">← Meetings</button>
+      <div id="meetingHead"></div>
+      <div class="chips" id="raceChips"></div>
+    </section>
+
+    <section class="panel hidden" id="racePanel">
+      <button type="button" class="linkish" id="backMeeting">← Races</button>
+      <div id="raceHead"></div>
+      <div id="selectionStrip" class="selection-strip"></div>
+      <div class="row">
+        <button type="button" id="compareAll">Compare all horses</button>
+        <button type="button" id="clearCompare">Clear compare</button>
+        <span class="hint">Click horse numbers to compare.</span>
+      </div>
+      <div class="chips" id="horseChips"></div>
+      <div id="compareBox"></div>
+      <div class="tabs" id="tabs"></div>
+      <div id="tabBody"></div>
+      <details class="weights">
+        <summary>Configurable scoring weights</summary>
+        <form id="weightForm" class="weight-grid"></form>
+      </details>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

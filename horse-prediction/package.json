@@ -1,0 +1,18 @@
+{
+  "name": "horse-prediction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "International horse-racing analysis platform using authorized sources only",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  }
+}
